@@ -1,0 +1,57 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    opacity: 1;
+    transition: opacity 0.5s ease-in-out;
+}
+
+/* Skill Badge Style */
+.skill-badge {
+    @apply bg-light-navy text-teal text-sm font-medium px-4 py-2 rounded-md border border-teal/20 shadow-sm transition-all duration-300 hover:shadow-teal/20 hover:shadow-md hover:-translate-y-1;
+}
+
+/* Project Card Style */
+.project-card {
+    @apply bg-light-navy p-6 rounded-lg shadow-lg transition-all duration-300 hover:shadow-xl hover:-translate-y-2 border border-lightest-navy/20;
+}
+
+.tech-tag {
+    @apply bg-navy text-teal/80 text-xs font-medium px-2.5 py-1 rounded-full;
+}
+
+.view-details-btn {
+    @apply inline-block mt-auto text-teal font-semibold text-sm hover:text-teal/80 transition-colors duration-300;
+}
+
+/* Skill Test Card Style */
+.skill-test-card {
+    @apply bg-light-navy p-6 rounded-lg shadow-lg border border-lightest-navy/20;
+}
+
+.code-block {
+    @apply bg-navy text-sm text-light-slate p-4 rounded-md overflow-x-auto;
+}
+
+/* Scroll Animations */
+.scroll-target {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.scroll-target.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.fade-in {
+    opacity: 0;
+    animation: fadeInAnimation 1s ease-in-out forwards;
+}
+
+@keyframes fadeInAnimation {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
